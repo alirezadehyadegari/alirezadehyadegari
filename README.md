@@ -136,4 +136,8 @@ Turning ideas into working software with clean, practical code and a constant de
 
 <sub>Thanks for visiting my profile!</sub>
 
+<br/>
+
+> **«هر چه می‌خواهی بشو، اما اول انسان باش.»**
+
 </div>
