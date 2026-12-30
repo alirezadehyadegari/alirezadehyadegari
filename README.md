@@ -141,6 +141,6 @@ Turning ideas into working software with clean, practical code and a constant de
 
 <br/>
 
-> **«هر چه می‌خواهی بشو، اما اول انسان باش.»**
+### «هر چه می‌خواهی بشو، اما اول انسان باش.»
 
 </div>
