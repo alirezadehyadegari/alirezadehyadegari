@@ -3,6 +3,9 @@
 <!-- HEADER -->
 <img src="assets/header.svg" alt="Alireza Dehyadegari - Electrical Engineer &amp; Programmer" width="100%"/>
 
+<!-- PORTRAIT -->
+<img src="assets/avatar.png" alt="Alireza Dehyadegari" width="240"/>
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=680&lines=Electrical+Engineer+%E2%9A%A1;Programmer+%F0%9F%92%BB;Always+learning+new+things+%F0%9F%8C%B1;Welcome+to+my+GitHub+profile+%F0%9F%91%8B)](https://github.com/alirezadehyadegari)
 
 <br/>
